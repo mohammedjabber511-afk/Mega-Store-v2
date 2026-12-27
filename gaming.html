@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Mohamed Jabber">
+    <title>Mega Store | Gaming</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="imgs/gaming.jpeg">
+</head>
+<body>
+    <nav class="top-navbar">
+        <div class="nav-inner">
+            <a href="index.html" class="brand-logo">Mega<span>Store</span></a>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="gaming.html">Gaming</a>
+                <a href="electronics.html">Electronics</a>
+                <a href="fashion.html">Fashion</a>
+                <a href="books.html">Books</a>
+                <a href="groceries.html">Groceries</a>
+                <a href="furniture.html">Furniture</a>
+            </div>
+            <div class="nav-controls">
+                <button type="button" id="theme-toggle-btn" class="theme-toggle-btn">🌙 Dark</button>
+                <button type="button" id="cart-toggle-btn" class="cart-toggle-btn">🛒 Cart (<span id="cart-count">0</span>)</button>
+            </div>
+        </div>
+    </nav>
+
+    <aside id="cart-drawer" class="cart-drawer hidden">
+        <div>
+            <div style="display:flex; justify-content:space-between; align-items:center;">
+                <h3>Shopping Cart</h3>
+                <button type="button" id="close-cart-btn" class="btn-secondary-action">✕</button>
+            </div>
+            <div id="cart-items-list" class="cart-items-list"></div>
+        </div>
+        <div>
+            <p style="margin-bottom:10px; font-weight:700;">Total: <span id="cart-total">$0.00</span></p>
+            <div class="card-actions">
+                <button type="button" id="checkout-btn">Checkout</button>
+                <button type="button" id="clear-cart-btn" class="btn-secondary-action">Clear</button>
+            </div>
+        </div>
+    </aside>
+
+    <main class="page-container">
+        <section class="Hero">
+            <div class="Hero-Card">
+                <header>
+                    <h1>🎮 Gaming Collection</h1>
+                    <p>Explore AAA titles, next-gen controllers, VR headsets, and digital gaming cards.</p>
+                    <p><a href="index.html">← Back to Home Page</a></p>
+                </header>
+            </div>
+        </section>
+
+        <section class="section-block">
+            <div class="section-heading-row">
+                <h2>Gaming Products (24 Items)</h2>
+                <input type="text" id="product-search" class="search-box" placeholder="Search games & gear...">
+            </div>
+            <div class="Flex">
+                <div class="Products-Cards"><span class="top-badge">Top Item</span><h3>PlayStation 5 DualSense Controller</h3><img src="https://images.unsplash.com/photo-1606144042614-b2417e99c4e3?auto=format&fit=crop&w=400&q=80" alt="DualSense"><p class="price-text">Price <span>$69.99</span></p><div class="card-actions"><button type="button">Buy Now</button><button type="button">Add to Cart</button></div></div>
+                <div class="Products-Cards"><span class="top-badge">New</span><h3>Meta Quest 3 VR Headset</h3><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRD8DzodROTKOqUp_ljMiRCZu_j78VNu2ErJjnOBP-tlA&s=10"><p class="price-text">Price <span>$499.00</span></p><div class="card-actions"><button type="button">Buy Now</button><button type="button">Add to Cart</button></div></div>
+                <div class="Products-Cards"><span class="top-badge">New</span><h3>Nintendo Switch OLED</h3><img src="https://images.unsplash.com/photo-1578303512597-81e6cc155b3e?auto=format&fit=crop&w=400&q=80" alt="Switch OLED"><p class="price-text">Price <span>$349.00</span></p><div class="card-actions"><button type="button">Buy Now</button><button type="button">Add to Cart</button></div></div>
+                <div class="Products-Cards"><span class="top-badge">New</span><h3>Steam Deck OLED 512GB</h3><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYfz6Vh5rpuBhWKH3G17uYMY3bvXubI3jzSFwioXMlTw&s=10" alt="Handheld Console"><p class="price-text">Price <span>$549.00</span></p><div class="card-actions"><button type="button">Buy Now</button><button type="button">Add to Cart</button></div></div>
+                <div class="Products-Cards"><h3>Minecraft Java &amp; Bedrock</h3><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcScTnaA2XgJIWUt31GVMdX9ZhYUV4i3QwFIhAbmGkPGag&s" alt="Minecraft"><p class="price-text">Price <span>$29.99</span></p><div class="card-actions"><button type="button">Buy Now</button><button type="button">Add to Cart</button></div></div>
+                <div class="Products-Cards"><h3>Grand Theft Auto V</h3><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSByXMOC626txF8-JaxWRO_vLYE3PTuXCGXEDyYI0AsDg&s=10" alt="GTA V"><p class="price-text">Price <span>$29.99</span></p><div class="card-actions"><button type="button">Buy Now</button><button type="button">Add to Cart</button></div></div>
+                <div class="Products-Cards"><h3>EA Sports FC 26</h3><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTsI3zL8YWCjPBLPlOJThS0toH_HjNPbHpOsbN4S2ZpCg&s=10   " alt="FC 26"><p class="price-text">Price <span>$69.99</span></p><div class="card-actions"><button type="button">Buy Now</button><button type="button">Add to Cart</button></div></div>
+                <div class="Products-Cards"><h3>Call of Duty: Black Ops 6</h3><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVA16k0IOQLOCNS4uL34vWUtvGYY2fWiADGMN-EkogDA&s=10" alt="COD"><p class="price-text">Price <span>$69.99</span></p><div class="card-actions"><button type="button">Buy Now</button><button type="button">Add to Cart</button></div></div>
+                <div class="Products-Cards"><h3>Cyberpunk 2077</h3><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQekME9O6F62pK3eAUasR_DkotVTe1er2p9AYMcwIROrA&s" alt="Cyberpunk"><p class="price-text">Price <span>$59.99</span></p><div class="card-actions"><button type="button">Buy Now</button><button type="button">Add to Cart</button></div></div>
+                <div class="Products-Cards"><h3>Red Dead Redemption 2</h3><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPhCRrOTeirpsj5y9mw3RA6IdBgTlsOIizDHQPa7PHRw&s=10" alt="RDR2"><p class="price-text">Price <span>$39.99</span></p><div class="card-actions"><button type="button">Buy Now</button><button type="button">Add to Cart</button></div></div>
+                <div class="Products-Cards"><h3>Elden Ring</h3><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWk9NacV1sBqNJUk5WrWuFlI93T_lqbxajO3QTdiVMiQ&s=10" alt="Elden Ring"><p class="price-text">Price <span>$59.99</span></p><div class="card-actions"><button type="button">Buy Now</button><button type="button">Add to Cart</button></div></div>
+                <div class="Products-Cards"><h3>Forza Horizon 5</h3><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqIYpvV3joX2JL0Z4e2sS-mbr4Kf-nyFc24F12At5_ug&s=10" alt="Forza"><p class="price-text">Price <span>$49.99</span></p><div class="card-actions"><button type="button">Buy Now</button><button type="button">Add to Cart</button></div></div>
+                <div class="Products-Cards"><h3>Assassin's Creed Shadows</h3><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2NO9S0B8rwdGRBbfML392waAxyjHmkqVDRgyG8MhUDw&s=10" alt="AC Shadows"><p class="price-text">Price <span>$69.99</span></p><div class="card-actions"><button type="button">Buy Now</button><button type="button">Add to Cart</button></div></div>
+                <div class="Products-Cards"><h3>Marvel's Spider-Man 2</h3><img src="https://images.unsplash.com/photo-1635805737707-575885ab0820?auto=format&fit=crop&w=400&q=80" alt="Spider-Man 2"><p class="price-text">Price <span>$69.99</span></p><div class="card-actions"><button type="button">Buy Now</button><button type="button">Add to Cart</button></div></div>
+                <div class="Products-Cards"><h3>God of War Ragnarök</h3><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThdx0vhWAquiOetnH_GJzkYs45yFfs0kvPJOVgEhHvuw&s=10" alt="God of War"><p class="price-text">Price <span>$59.99</span></p><div class="card-actions"><button type="button">Buy Now</button><button type="button">Add to Cart</button></div></div>
+                <div class="Products-Cards"><h3>The Last of Us Part I</h3><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXL0swPJuHc_dtrwj6YSGkT7uaAb3mckiPMINfBY8VsA&s=10" alt="TLOU"><p class="price-text">Price <span>$59.99</span></p><div class="card-actions"><button type="button">Buy Now</button><button type="button">Add to Cart</button></div></div>
+                <div class="Products-Cards"><h3>Resident Evil 4 Remake</h3><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnu30rn4maswQbFiHI5N6pqggS5s931BVB5TD6pcyQ0g&s=10" alt="RE4"><p class="price-text">Price <span>$39.99</span></p><div class="card-actions"><button type="button">Buy Now</button><button type="button">Add to Cart</button></div></div>
+                <div class="Products-Cards"><h3>Hogwarts Legacy</h3><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKavHrZDfcRy4W_j7h4xg5A-2KBZXKrhtSn5OdJ47ULg&s=10" alt="Hogwarts"><p class="price-text">Price <span>$59.99</span></p><div class="card-actions"><button type="button">Buy Now</button><button type="button">Add to Cart</button></div></div>
+                <div class="Products-Cards"><h3>Black Myth: Wukong</h3><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQECCamfiwDZPJxsOg9wMiCPU2vekDna_AxF_lHx_9z_g&s=10" alt="Wukong"><p class="price-text">Price <span>$59.99</span></p><div class="card-actions"><button type="button">Buy Now</button><button type="button">Add to Cart</button></div></div>
+                <div class="Products-Cards"><h3>DOOM: The Dark Ages</h3><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTH-17Cu9sXRXi4wZdTFBmrmXsEteXOGKnYywjYWKWyog&s=10" alt="DOOM"><p class="price-text">Price <span>$69.99</span></p><div class="card-actions"><button type="button">Buy Now</button><button type="button">Add to Cart</button></div></div>
+                <div class="Products-Cards"><h3>Helldivers 2</h3><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ03AuuzSI2DQ0tQZp1_kzqk5Uv0A5ll9ClLbKgFCgfIA&s=10" alt="Helldivers 2"><p class="price-text">Price <span>$39.99</span></p><div class="card-actions"><button type="button">Buy Now</button><button type="button">Add to Cart</button></div></div>
+                <div class="Products-Cards"><h3>Baldur's Gate 3</h3><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3tn3SdIqH1CGbkd4vbyzudIfEOPkoXHvq-z73JSlCUQ&s=10" alt="BG3"><p class="price-text">Price <span>$59.99</span></p><div class="card-actions"><button type="button">Buy Now</button><button type="button">Add to Cart</button></div></div>
+                <div class="Products-Cards"><h3>Valorant Points Pack</h3><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRV4KHOSvr1qa0sBP_j9i-B7WrygZ7v3YmrEnsKLzfLQw&s=10" alt="Valorant"><p class="price-text">Price <span>$19.99</span></p><div class="card-actions"><button type="button">Buy Now</button><button type="button">Add to Cart</button></div></div>
+                <div class="Products-Cards"><h3>Rocket League Credits Pack</h3><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZTHeAjd42DK7kiJBLkzPswQFchSLl3NsVL2o8GTtihg&s" alt="Rocket League"><p class="price-text">Price <span>$14.99</span></p><div class="card-actions"><button type="button">Buy Now</button><button type="button">Add to Cart</button></div></div>
+            </div>
+        </section>
+    </main>
+
+    <footer><p>© 2026 MegaStore. All Rights Reserved.</p></footer>
+    <script src="store.js"></script>
+</body>
+</html>

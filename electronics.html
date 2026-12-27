@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Mohamed Jabber">
+    <title>Mega Store | Electronics</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="imgs/electronics.jpeg">
+</head>
+<body>
+    <nav class="top-navbar">
+        <div class="nav-inner">
+            <a href="index.html" class="brand-logo">Mega<span>Store</span></a>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="gaming.html">Gaming</a>
+                <a href="electronics.html">Electronics</a>
+                <a href="fashion.html">Fashion</a>
+                <a href="books.html">Books</a>
+                <a href="groceries.html">Groceries</a>
+                <a href="furniture.html">Furniture</a>
+            </div>
+            <div class="nav-controls">
+                <button type="button" id="theme-toggle-btn" class="theme-toggle-btn">🌙 Dark</button>
+                <button type="button" id="cart-toggle-btn" class="cart-toggle-btn">🛒 Cart (<span id="cart-count">0</span>)</button>
+            </div>
+        </div>
+    </nav>
+
+    <aside id="cart-drawer" class="cart-drawer hidden">
+        <div>
+            <div style="display:flex; justify-content:space-between; align-items:center;">
+                <h3>Shopping Cart</h3>
+                <button type="button" id="close-cart-btn" class="btn-secondary-action">✕</button>
+            </div>
+            <div id="cart-items-list" class="cart-items-list"></div>
+        </div>
+        <div>
+            <p style="margin-bottom:10px; font-weight:700;">Total: <span id="cart-total">$0.00</span></p>
+            <div class="card-actions">
+                <button type="button" id="checkout-btn">Checkout</button>
+                <button type="button" id="clear-cart-btn" class="btn-secondary-action">Clear</button>
+            </div>
+        </div>
+    </aside>
+
+    <main class="page-container">
+        <section class="Hero">
+            <div class="Hero-Card">
+                <header>
+                    <h1>💻 Electronics Collection</h1>
+                    <p>High-performance PC parts, laptops, smartphones, and smart audio gear.</p>
+                    <p><a href="index.html">← Back to Home Page</a></p>
+                </header>
+            </div>
+        </section>
+
+        <section class="section-block">
+            <div class="section-heading-row">
+                <h2>Electronics Products (24 Items)</h2>
+                <input type="text" id="product-search" class="search-box" placeholder="Search electronics...">
+            </div>
+            <div class="Flex">
+                <div class="Products-Cards"><span class="top-badge">Top Item</span><h3>MacBook Pro 16" M4</h3><img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=400&q=80" alt="MacBook"><p class="price-text">Price <span>$2,499</span></p><div class="card-actions"><button type="button">Buy Now</button><button type="button">Add to Cart</button></div></div>
+                <div class="Products-Cards"><span class="top-badge">Top Item</span><h3>iPhone 16 Pro</h3><img src="https://images.unsplash.com/photo-1510557880182-3d4d3cba35a5?auto=format&fit=crop&w=400&q=80" alt="iPhone 16"><p class="price-text">Price <span>$999</span></p><div class="card-actions"><button type="button">Buy Now</button><button type="button">Add to Cart</button></div></div>
+                <div class="Products-Cards"><span class="top-badge">New</span><h3>Samsung Galaxy S25 Ultra</h3><img src="https://images.unsplash.com/photo-1610945415295-d9bbf067e59c?auto=format&fit=crop&w=400&q=80" alt="Galaxy"><p class="price-text">Price <span>$1,199</span></p><div class="card-actions"><button type="button">Buy Now</button><button type="button">Add to Cart</button></div></div>
+                <div class="Products-Cards"><span class="top-badge">New</span><h3>iPad Air M2 13"</h3><img src="https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?auto=format&fit=crop&w=400&q=80" alt="iPad"><p class="price-text">Price <span>$799</span></p><div class="card-actions"><button type="button">Buy Now</button><button type="button">Add to Cart</button></div></div>
+                <div class="Products-Cards"><h3>RTX 5090 Graphics Card</h3><img src="https://images.unsplash.com/photo-1591488320449-011701bb6704?auto=format&fit=crop&w=400&q=80" alt="GPU"><p class="price-text">Price <span>$1,999</span></p><div class="card-actions"><button type="button">Buy Now</button><button type="button">Add to Cart</button></div></div>
+                <div class="Products-Cards"><h3>Intel Core i9-14900K</h3><img src="https://images.unsplash.com/photo-1555617981-dac3880eac6e?auto=format&fit=crop&w=400&q=80" alt="CPU"><p class="price-text">Price <span>$599</span></p><div class="card-actions"><button type="button">Buy Now</button><button type="button">Add to Cart</button></div></div>
+                <div class="Products-Cards"><h3>32GB DDR5 RGB RAM</h3><img src="https://images.unsplash.com/photo-1562976540-1502c2145186?auto=format&fit=crop&w=400&q=80" alt="RAM"><p class="price-text">Price <span>$250</span></p><div class="card-actions"><button type="button">Buy Now</button><button type="button">Add to Cart</button></div></div>
+                <div class="Products-Cards"><h3>Montech XR Gaming Case</h3><img src="https://images.unsplash.com/photo-1587202372775-e229f172b9d7?auto=format&fit=crop&w=400&q=80" alt="PC Case"><p class="price-text">Price <span>$69.98</span></p><div class="card-actions"><button type="button">Buy Now</button><button type="button">Add to Cart</button></div></div>
+                <div class="Products-Cards"><h3>Smart Watch Ultra</h3><img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=400&q=80" alt="Smart Watch"><p class="price-text">Price <span>$249</span></p><div class="card-actions"><button type="button">Buy Now</button><button type="button">Add to Cart</button></div></div>
+                <div class="Products-Cards"><h3>ASUS ROG Crosshair X870E</h3><img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=400&q=80" alt="Motherboard"><p class="price-text">Price <span>$1,299</span></p><div class="card-actions"><button type="button">Buy Now</button><button type="button">Add to Cart</button></div></div>
+                <div class="Products-Cards"><h3>Asus ROG Swift OLED 32"</h3><img src="https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?auto=format&fit=crop&w=400&q=80" alt="OLED Monitor"><p class="price-text">Price <span>$1,199</span></p><div class="card-actions"><button type="button">Buy Now</button><button type="button">Add to Cart</button></div></div>
+                <div class="Products-Cards"><h3>Asus ROG THOR 1600W PSU</h3><img src="https://images.unsplash.com/photo-1587202372634-32705e3bf49c?auto=format&fit=crop&w=400&q=80" alt="PSU"><p class="price-text">Price <span>$1,021</span></p><div class="card-actions"><button type="button">Buy Now</button><button type="button">Add to Cart</button></div></div>
+                <div class="Products-Cards"><h3>20W Wireless Fast Charger</h3><img src="https://images.unsplash.com/photo-1583863788434-e58a36330cf0?auto=format&fit=crop&w=400&q=80" alt="Charger"><p class="price-text">Price <span>$49</span></p><div class="card-actions"><button type="button">Buy Now</button><button type="button">Add to Cart</button></div></div>
+                <div class="Products-Cards"><h3>Microsoft Windows 11 Pro</h3><img src="https://images.unsplash.com/photo-1624571409412-1f253e1ecc89?auto=format&fit=crop&w=400&q=80" alt="Windows 11"><p class="price-text">Price <span>$198</span></p><div class="card-actions"><button type="button">Buy Now</button><button type="button">Add to Cart</button></div></div>
+                <div class="Products-Cards"><h3>Xbox Series X 1TB</h3><img src="https://images.unsplash.com/photo-1621259182978-fbf93132d53d?auto=format&fit=crop&w=400&q=80" alt="Xbox"><p class="price-text">Price <span>$599.99</span></p><div class="card-actions"><button type="button">Buy Now</button><button type="button">Add to Cart</button></div></div>
+                <div class="Products-Cards"><h3>PlayStation 5 Console</h3><img src="https://images.unsplash.com/photo-1606813907291-d86efa9b94db?auto=format&fit=crop&w=400&q=80" alt="PS5"><p class="price-text">Price <span>$499</span></p><div class="card-actions"><button type="button">Buy Now</button><button type="button">Add to Cart</button></div></div>
+                <div class="Products-Cards"><h3>Logitech G Pro X Superlight</h3><img src="https://images.unsplash.com/photo-1527814050087-3793815479db?auto=format&fit=crop&w=400&q=80" alt="Mouse"><p class="price-text">Price <span>$130</span></p><div class="card-actions"><button type="button">Buy Now</button><button type="button">Add to Cart</button></div></div>
+                <div class="Products-Cards"><h3>HP LaserJet Pro Printer</h3><img src="https://images.unsplash.com/photo-1612815154858-60aa4c59eaa6?auto=format&fit=crop&w=400&q=80" alt="Printer"><p class="price-text">Price <span>$186.65</span></p><div class="card-actions"><button type="button">Buy Now</button><button type="button">Add to Cart</button></div></div>
+                <div class="Products-Cards"><h3>TP-Link Wi-Fi 7 Router</h3><img src="https://images.unsplash.com/photo-1544197150-b99a580bb7a8?auto=format&fit=crop&w=400&q=80" alt="Router"><p class="price-text">Price <span>$600</span></p><div class="card-actions"><button type="button">Buy Now</button><button type="button">Add to Cart</button></div></div>
+                <div class="Products-Cards"><h3>JBL Charge 6 Speaker</h3><img src="https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?auto=format&fit=crop&w=400&q=80" alt="Speaker"><p class="price-text">Price <span>$200</span></p><div class="card-actions"><button type="button">Buy Now</button><button type="button">Add to Cart</button></div></div>
+                <div class="Products-Cards"><h3>Samsung 990 Pro 2TB SSD</h3><img src="https://images.unsplash.com/photo-1597872200969-2b65d56bd16b?auto=format&fit=crop&w=400&q=80" alt="SSD"><p class="price-text">Price <span>$390</span></p><div class="card-actions"><button type="button">Buy Now</button><button type="button">Add to Cart</button></div></div>
+                <div class="Products-Cards"><h3>SteelSeries Apex Pro</h3><img src="https://images.unsplash.com/photo-1595225476474-87563907a212?auto=format&fit=crop&w=400&q=80" alt="Keyboard"><p class="price-text">Price <span>$239.99</span></p><div class="card-actions"><button type="button">Buy Now</button><button type="button">Add to Cart</button></div></div>
+                <div class="Products-Cards"><h3>Wireless Gaming Headset</h3><img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=400&q=80" alt="Headset"><p class="price-text">Price <span>$89</span></p><div class="card-actions"><button type="button">Buy Now</button><button type="button">Add to Cart</button></div></div>
+                <div class="Products-Cards"><span class="top-badge">New</span><h3>Sony Alpha 4K Camera</h3><img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=400&q=80" alt="Camera"><p class="price-text">Price <span>$1,099</span></p><div class="card-actions"><button type="button">Buy Now</button><button type="button">Add to Cart</button></div></div>
+            </div>
+        </section>
+    </main>
+
+    <footer><p>© 2026 MegaStore. All Rights Reserved.</p></footer>
+    <script src="store.js"></script>
+</body>
+</html>

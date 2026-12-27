@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Mohamed Jabber">
+    <title>Mega Store | Books</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="imgs/books.jpeg">
+</head>
+<body>
+    <nav class="top-navbar">
+        <div class="nav-inner">
+            <a href="index.html" class="brand-logo">Mega<span>Store</span></a>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="gaming.html">Gaming</a>
+                <a href="electronics.html">Electronics</a>
+                <a href="fashion.html">Fashion</a>
+                <a href="books.html">Books</a>
+                <a href="groceries.html">Groceries</a>
+                <a href="furniture.html">Furniture</a>
+            </div>
+            <div class="nav-controls">
+                <button type="button" id="theme-toggle-btn" class="theme-toggle-btn">🌙 Dark</button>
+                <button type="button" id="cart-toggle-btn" class="cart-toggle-btn">🛒 Cart (<span id="cart-count">0</span>)</button>
+            </div>
+        </div>
+    </nav>
+
+    <aside id="cart-drawer" class="cart-drawer hidden">
+        <div>
+            <div style="display:flex; justify-content:space-between; align-items:center;">
+                <h3>Shopping Cart</h3>
+                <button type="button" id="close-cart-btn" class="btn-secondary-action">✕</button>
+            </div>
+            <div id="cart-items-list" class="cart-items-list"></div>
+        </div>
+        <div>
+            <p style="margin-bottom:10px; font-weight:700;">Total: <span id="cart-total">$0.00</span></p>
+            <div class="card-actions">
+                <button type="button" id="checkout-btn">Checkout</button>
+                <button type="button" id="clear-cart-btn" class="btn-secondary-action">Clear</button>
+            </div>
+        </div>
+    </aside>
+
+    <main class="page-container">
+        <section class="Hero">
+            <div class="Hero-Card">
+                <header>
+                    <h1>📚 Books Collection</h1>
+                    <p>Bestselling novels, adventure stories, science classics, and coding guides.</p>
+                    <p><a href="index.html">← Back to Home Page</a></p>
+                </header>
+            </div>
+        </section>
+
+        <section class="section-block">
+            <div class="section-heading-row">
+                <h2>Books Products (22 Items)</h2>
+                <input type="text" id="product-search" class="search-box" placeholder="Search books...">
+            </div>
+            <div class="Flex">
+                <div class="Products-Cards"><span class="top-badge">Top Item</span><h3>Atomic Habits</h3><img src="https://images.unsplash.com/photo-1544947950-fa07a98d237f?auto=format&fit=crop&w=400&q=80" alt="Book"><p class="price-text">Price <span>$22</span></p><div class="card-actions"><button type="button">Buy Now</button><button type="button">Add to Cart</button></div></div>
+                <div class="Products-Cards"><span class="top-badge">New</span><h3>Clean Code Handbook</h3><img src="https://images.unsplash.com/photo-1532012197267-da84d127e765?auto=format&fit=crop&w=400&q=80" alt="Book"><p class="price-text">Price <span>$35</span></p><div class="card-actions"><button type="button">Buy Now</button><button type="button">Add to Cart</button></div></div>
+                <div class="Products-Cards"><h3>The Disappearing Diamond</h3><img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=400&q=80" alt="Book"><p class="price-text">Price <span>$25</span></p><div class="card-actions"><button type="button">Buy Now</button><button type="button">Add to Cart</button></div></div>
+                <div class="Products-Cards"><h3>The Face-Off Game</h3><img src="https://images.unsplash.com/photo-1543002588-bfa74002ed7e?auto=format&fit=crop&w=400&q=80" alt="Book"><p class="price-text">Price <span>$30</span></p><div class="card-actions"><button type="button">Buy Now</button><button type="button">Add to Cart</button></div></div>
+                <div class="Products-Cards"><h3>Unmasking The Unknown</h3><img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=400&q=80" alt="Book"><p class="price-text">Price <span>$30</span></p><div class="card-actions"><button type="button">Buy Now</button><button type="button">Add to Cart</button></div></div>
+                <div class="Products-Cards"><h3>Jungle Of Giants</h3><img src="https://images.unsplash.com/photo-1495446815901-a7297e633e8d?auto=format&fit=crop&w=400&q=80" alt="Book"><p class="price-text">Price <span>$25</span></p><div class="card-actions"><button type="button">Buy Now</button><button type="button">Add to Cart</button></div></div>
+                <div class="Products-Cards"><h3>Adventure On The Lost Island</h3><img src="https://images.unsplash.com/photo-1497633762265-9d179a990aa6?auto=format&fit=crop&w=400&q=80" alt="Book"><p class="price-text">Price <span>$30</span></p><div class="card-actions"><button type="button">Buy Now</button><button type="button">Add to Cart</button></div></div>
+                <div class="Products-Cards"><h3>Mind's Maze</h3><img src="https://images.unsplash.com/photo-1519682337058-a94d519337bc?auto=format&fit=crop&w=400&q=80" alt="Book"><p class="price-text">Price <span>$25</span></p><div class="card-actions"><button type="button">Buy Now</button><button type="button">Add to Cart</button></div></div>
+                <div class="Products-Cards"><h3>A Recipe for Success</h3><img src="https://images.unsplash.com/photo-1589829085413-56de8ae18c73?auto=format&fit=crop&w=400&q=80" alt="Book"><p class="price-text">Price <span>$20</span></p><div class="card-actions"><button type="button">Buy Now</button><button type="button">Add to Cart</button></div></div>
+                <div class="Products-Cards"><h3>The Unseen Path to Freedom</h3><img src="https://images.unsplash.com/photo-1476275466078-4007374efbbe?auto=format&fit=crop&w=400&q=80" alt="Book"><p class="price-text">Price <span>$30</span></p><div class="card-actions"><button type="button">Buy Now</button><button type="button">Add to Cart</button></div></div>
+                <div class="Products-Cards"><h3>Designing The Future</h3><img src="https://images.unsplash.com/photo-1516979187457-637abb4f9353?auto=format&fit=crop&w=400&q=80" alt="Book"><p class="price-text">Price <span>$30</span></p><div class="card-actions"><button type="button">Buy Now</button><button type="button">Add to Cart</button></div></div>
+                <div class="Products-Cards"><h3>From Code to Consciousness</h3><img src="https://images.unsplash.com/photo-1550399105-c4db5fb85c18?auto=format&fit=crop&w=400&q=80" alt="Book"><p class="price-text">Price <span>$30</span></p><div class="card-actions"><button type="button">Buy Now</button><button type="button">Add to Cart</button></div></div>
+                <div class="Products-Cards"><h3>Legacy Of Lies</h3><img src="https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?auto=format&fit=crop&w=400&q=80" alt="Book"><p class="price-text">Price <span>$25</span></p><div class="card-actions"><button type="button">Buy Now</button><button type="button">Add to Cart</button></div></div>
+                <div class="Products-Cards"><h3>A Young Mind's Journey</h3><img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=400&q=80" alt="Book"><p class="price-text">Price <span>$20</span></p><div class="card-actions"><button type="button">Buy Now</button><button type="button">Add to Cart</button></div></div>
+                <div class="Products-Cards"><h3>The Path To Stars</h3><img src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=400&q=80" alt="Book"><p class="price-text">Price <span>$25</span></p><div class="card-actions"><button type="button">Buy Now</button><button type="button">Add to Cart</button></div></div>
+                <div class="Products-Cards"><h3>IBN SINA Biography</h3><img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=400&q=80" alt="Book"><p class="price-text">Price <span>$30</span></p><div class="card-actions"><button type="button">Buy Now</button><button type="button">Add to Cart</button></div></div>
+                <div class="Products-Cards"><h3>Guardian Of The Holy City</h3><img src="https://images.unsplash.com/photo-1543002588-bfa74002ed7e?auto=format&fit=crop&w=400&q=80" alt="Book"><p class="price-text">Price <span>$30</span></p><div class="card-actions"><button type="button">Buy Now</button><button type="button">Add to Cart</button></div></div>
+                <div class="Products-Cards"><h3>Smiles Beyond The Mirror</h3><img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=400&q=80" alt="Book"><p class="price-text">Price <span>$30</span></p><div class="card-actions"><button type="button">Buy Now</button><button type="button">Add to Cart</button></div></div>
+                <div class="Products-Cards"><h3>The Disappearance of Emily Brown</h3><img src="https://images.unsplash.com/photo-1495446815901-a7297e633e8d?auto=format&fit=crop&w=400&q=80" alt="Book"><p class="price-text">Price <span>$20</span></p><div class="card-actions"><button type="button">Buy Now</button><button type="button">Add to Cart</button></div></div>
+                <div class="Products-Cards"><h3>The Path to Home</h3><img src="https://images.unsplash.com/photo-1497633762265-9d179a990aa6?auto=format&fit=crop&w=400&q=80" alt="Book"><p class="price-text">Price <span>$15</span></p><div class="card-actions"><button type="button">Buy Now</button><button type="button">Add to Cart</button></div></div>
+                <div class="Products-Cards"><h3>The House of Hilltop</h3><img src="https://images.unsplash.com/photo-1519682337058-a94d519337bc?auto=format&fit=crop&w=400&q=80" alt="Book"><p class="price-text">Price <span>$10</span></p><div class="card-actions"><button type="button">Buy Now</button><button type="button">Add to Cart</button></div></div>
+                <div class="Products-Cards"><h3>The Lake Of Secrets</h3><img src="https://images.unsplash.com/photo-1544947950-fa07a98d237f?auto=format&fit=crop&w=400&q=80" alt="Book"><p class="price-text">Price <span>$30</span></p><div class="card-actions"><button type="button">Buy Now</button><button type="button">Add to Cart</button></div></div>
+            </div>
+        </section>
+    </main>
+
+    <footer><p>© 2026 MegaStore. All Rights Reserved.</p></footer>
+    <script src="store.js"></script>
+</body>
+</html>

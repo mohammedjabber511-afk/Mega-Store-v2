@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Mohamed Jabber">
+    <title>Mega Store | Groceries</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="imgs/groceries.jpeg">
+</head>
+<body>
+    <nav class="top-navbar">
+        <div class="nav-inner">
+            <a href="index.html" class="brand-logo">Mega<span>Store</span></a>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="gaming.html">Gaming</a>
+                <a href="electronics.html">Electronics</a>
+                <a href="fashion.html">Fashion</a>
+                <a href="books.html">Books</a>
+                <a href="groceries.html">Groceries</a>
+                <a href="furniture.html">Furniture</a>
+            </div>
+            <div class="nav-controls">
+                <button type="button" id="theme-toggle-btn" class="theme-toggle-btn">🌙 Dark</button>
+                <button type="button" id="cart-toggle-btn" class="cart-toggle-btn">🛒 Cart (<span id="cart-count">0</span>)</button>
+            </div>
+        </div>
+    </nav>
+
+    <aside id="cart-drawer" class="cart-drawer hidden">
+        <div>
+            <div style="display:flex; justify-content:space-between; align-items:center;">
+                <h3>Shopping Cart</h3>
+                <button type="button" id="close-cart-btn" class="btn-secondary-action">✕</button>
+            </div>
+            <div id="cart-items-list" class="cart-items-list"></div>
+        </div>
+        <div>
+            <p style="margin-bottom:10px; font-weight:700;">Total: <span id="cart-total">$0.00</span></p>
+            <div class="card-actions">
+                <button type="button" id="checkout-btn">Checkout</button>
+                <button type="button" id="clear-cart-btn" class="btn-secondary-action">Clear</button>
+            </div>
+        </div>
+    </aside>
+
+    <main class="page-container">
+        <section class="Hero">
+            <div class="Hero-Card">
+                <header>
+                    <h1>🛒 Groceries Collection</h1>
+                    <p>Fresh dairy, fruits, pantry staples, coffee, and daily household essentials.</p>
+                    <p><a href="index.html">← Back to Home Page</a></p>
+                </header>
+            </div>
+        </section>
+
+        <section class="section-block">
+            <div class="section-heading-row">
+                <h2>Groceries Products (22 Items)</h2>
+                <input type="text" id="product-search" class="search-box" placeholder="Search groceries...">
+            </div>
+            <div class="Flex">
+                <div class="Products-Cards"><span class="top-badge">Top Item</span><h3>Ground Coffee 500g</h3><img src="https://images.unsplash.com/photo-1559056199-641a0ac8b55e?auto=format&fit=crop&w=400&q=80" alt="Coffee"><p class="price-text">Price <span>$8.99</span></p><div class="card-actions"><button type="button">Buy Now</button><button type="button">Add to Cart</button></div></div>
+                <div class="Products-Cards"><span class="top-badge">New</span><h3>Extra Virgin Olive Oil 1L</h3><img src="https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?auto=format&fit=crop&w=400&q=80" alt="Olive Oil"><p class="price-text">Price <span>$11.50</span></p><div class="card-actions"><button type="button">Buy Now</button><button type="button">Add to Cart</button></div></div>
+                <div class="Products-Cards"><span class="top-badge">New</span><h3>Organic Wild Honey 500g</h3><img src="https://images.unsplash.com/photo-1587049352846-4a222e784d38?auto=format&fit=crop&w=400&q=80" alt="Honey"><p class="price-text">Price <span>$9.49</span></p><div class="card-actions"><button type="button">Buy Now</button><button type="button">Add to Cart</button></div></div>
+                <div class="Products-Cards"><h3>Fresh Milk 1L</h3><img src="https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=400&q=80" alt="Milk"><p class="price-text">Price <span>$2.99</span></p><div class="card-actions"><button type="button">Buy Now</button><button type="button">Add to Cart</button></div></div>
+                <div class="Products-Cards"><h3>Brown Eggs (12 Pack)</h3><img src="https://images.unsplash.com/photo-1582722872445-44dc5f7e3c8f?auto=format&fit=crop&w=400&q=80" alt="Eggs"><p class="price-text">Price <span>$4.49</span></p><div class="card-actions"><button type="button">Buy Now</button><button type="button">Add to Cart</button></div></div>
+                <div class="Products-Cards"><h3>Artisan White Bread</h3><img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=400&q=80" alt="Bread"><p class="price-text">Price <span>$2.50</span></p><div class="card-actions"><button type="button">Buy Now</button><button type="button">Add to Cart</button></div></div>
+                <div class="Products-Cards"><h3>Aged Cheddar Cheese</h3><img src="https://images.unsplash.com/photo-1618164436241-4473940d1f5c?auto=format&fit=crop&w=400&q=80" alt="Cheese"><p class="price-text">Price <span>$5.99</span></p><div class="card-actions"><button type="button">Buy Now</button><button type="button">Add to Cart</button></div></div>
+                <div class="Products-Cards"><h3>Natural Butter 250g</h3><img src="https://images.unsplash.com/photo-1589985270826-4b7bb135bc9d?auto=format&fit=crop&w=400&q=80" alt="Butter"><p class="price-text">Price <span>$3.75</span></p><div class="card-actions"><button type="button">Buy Now</button><button type="button">Add to Cart</button></div></div>
+                <div class="Products-Cards"><h3>Fresh Orange Juice 1L</h3><img src="https://images.unsplash.com/photo-1600271886742-f049cd451bba?auto=format&fit=crop&w=400&q=80" alt="Orange Juice"><p class="price-text">Price <span>$3.20</span></p><div class="card-actions"><button type="button">Buy Now</button><button type="button">Add to Cart</button></div></div>
+                <div class="Products-Cards"><h3>Cola Classic 2L</h3><img src="https://images.unsplash.com/photo-1622483767028-3f66f32aef97?auto=format&fit=crop&w=400&q=80" alt="Cola"><p class="price-text">Price <span>$2.30</span></p><div class="card-actions"><button type="button">Buy Now</button><button type="button">Add to Cart</button></div></div>
+                <div class="Products-Cards"><h3>Basmati Rice 5kg</h3><img src="https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=400&q=80" alt="Rice"><p class="price-text">Price <span>$12.99</span></p><div class="card-actions"><button type="button">Buy Now</button><button type="button">Add to Cart</button></div></div>
+                <div class="Products-Cards"><h3>Italian Pasta 500g</h3><img src="https://images.unsplash.com/photo-1551462147-ff29053bfc14?auto=format&fit=crop&w=400&q=80" alt="Pasta"><p class="price-text">Price <span>$2.10</span></p><div class="card-actions"><button type="button">Buy Now</button><button type="button">Add to Cart</button></div></div>
+                <div class="Products-Cards"><h3>Tomato Ketchup</h3><img src="https://images.unsplash.com/photo-1472476443507-c7a5948772fc?auto=format&fit=crop&w=400&q=80" alt="Ketchup"><p class="price-text">Price <span>$3.49</span></p><div class="card-actions"><button type="button">Buy Now</button><button type="button">Add to Cart</button></div></div>
+                <div class="Products-Cards"><h3>Crispy Potato Chips</h3><img src="https://images.unsplash.com/photo-1566478989037-eec170784d0b?auto=format&fit=crop&w=400&q=80" alt="Chips"><p class="price-text">Price <span>$2.99</span></p><div class="card-actions"><button type="button">Buy Now</button><button type="button">Add to Cart</button></div></div>
+                <div class="Products-Cards"><h3>Chocolate Chip Cookies</h3><img src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?auto=format&fit=crop&w=400&q=80" alt="Cookies"><p class="price-text">Price <span>$3.25</span></p><div class="card-actions"><button type="button">Buy Now</button><button type="button">Add to Cart</button></div></div>
+                <div class="Products-Cards"><h3>Crunchy Corn Flakes</h3><img src="https://images.unsplash.com/photo-1521483451569-e33803c0330c?auto=format&fit=crop&w=400&q=80" alt="Corn Flakes"><p class="price-text">Price <span>$5.50</span></p><div class="card-actions"><button type="button">Buy Now</button><button type="button">Add to Cart</button></div></div>
+                <div class="Products-Cards"><h3>Organic Green Tea (25 Bags)</h3><img src="https://images.unsplash.com/photo-1627435601361-ec25f5b1d0e5?auto=format&fit=crop&w=400&q=80" alt="Green Tea"><p class="price-text">Price <span>$4.25</span></p><div class="card-actions"><button type="button">Buy Now</button><button type="button">Add to Cart</button></div></div>
+                <div class="Products-Cards"><h3>Fresh Bananas 1kg</h3><img src="https://images.unsplash.com/photo-1571771894821-ce9b6c11b08e?auto=format&fit=crop&w=400&q=80" alt="Bananas"><p class="price-text">Price <span>$2.40</span></p><div class="card-actions"><button type="button">Buy Now</button><button type="button">Add to Cart</button></div></div>
+                <div class="Products-Cards"><h3>Fresh Red Apples 1kg</h3><img src="https://images.unsplash.com/photo-1560806887-1e4cd0b6cbd6?auto=format&fit=crop&w=400&q=80" alt="Apples"><p class="price-text">Price <span>$3.80</span></p><div class="card-actions"><button type="button">Buy Now</button><button type="button">Add to Cart</button></div></div>
+                <div class="Products-Cards"><h3>Fresh Tomatoes 1kg</h3><img src="https://images.unsplash.com/photo-1546470427-227c7369a9b8?auto=format&fit=crop&w=400&q=80" alt="Tomatoes"><p class="price-text">Price <span>$2.60</span></p><div class="card-actions"><button type="button">Buy Now</button><button type="button">Add to Cart</button></div></div>
+                <div class="Products-Cards"><h3>Chicken Breast Fillet 1kg</h3><img src="https://images.unsplash.com/photo-1604503468506-a8da13d82791?auto=format&fit=crop&w=400&q=80" alt="Chicken"><p class="price-text">Price <span>$9.99</span></p><div class="card-actions"><button type="button">Buy Now</button><button type="button">Add to Cart</button></div></div>
+                <div class="Products-Cards"><h3>Frozen French Fries 1kg</h3><img src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=400&q=80" alt="Fries"><p class="price-text">Price <span>$4.99</span></p><div class="card-actions"><button type="button">Buy Now</button><button type="button">Add to Cart</button></div></div>
+            </div>
+        </section>
+    </main>
+
+    <footer><p>© 2026 MegaStore. All Rights Reserved.</p></footer>
+    <script src="store.js"></script>
+</body>
+</html>
